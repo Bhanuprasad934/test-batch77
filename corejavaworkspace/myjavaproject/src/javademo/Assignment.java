@@ -31,9 +31,9 @@ public class Assignment {
 	        new Assignment().printCGPA();
 	    }
 
-	    // Main method - empty, no object created here
+	    
 	    public static void main(String[] args) {
-	        // Nothing to do here
+
 	    }
 	
 }

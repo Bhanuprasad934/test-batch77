@@ -1,5 +1,6 @@
 package javademo;
 
+
 public class ObjectCount {
 	static void staticmethod1() {
 		System.out.println("method1 called");
