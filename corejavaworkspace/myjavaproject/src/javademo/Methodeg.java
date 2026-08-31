@@ -129,14 +129,30 @@ public class Methodeg {
      void avatar() { 
     	 System.out.println("Avatar");
     	 }
-     void titanic() { System.out.println("Titanic"); }
-     void inception() { System.out.println("Inception"); }
-     void interstellar() { System.out.println("Interstellar"); }
-     void dhoom() { System.out.println("Dhoom 3"); }
-     void war() { System.out.println("War"); }
-     void tiger() { System.out.println("Tiger 3"); }
-     void don() { System.out.println("Don 2"); }
-     void krish() { System.out.println("Krrish 3"); }
+     void titanic() { 
+    	 System.out.println("Titanic"); 
+    	 }
+     void inception() { 
+    	 System.out.println("Inception");
+    	 }
+     void interstellar() {
+    	 System.out.println("Interstellar");
+    	 }
+     void dhoom() { 
+    	 System.out.println("Dhoom 3");
+    	 }
+     void war() {
+    	 System.out.println("War"); 
+    	 }
+     void tiger() {
+    	 System.out.println("Tiger 3");
+    	 }
+     void don() { 
+    	 System.out.println("Don 2"); 
+    	 }
+     void krish() { 
+    	 System.out.println("Krrish 3");
+    	 }
      void raOne() { System.out.println("Ra One"); }
      void robot() { System.out.println("Robot 2.0"); }
      void master() { System.out.println("Master"); }
