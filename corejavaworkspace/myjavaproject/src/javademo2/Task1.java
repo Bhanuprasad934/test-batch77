@@ -8,12 +8,15 @@ public class Task1 {
 		System.out.println("Deposit amount :" +amount);
 		
 		 balance = balance+ amount;
+		 System.out.println("balance :"+balance);
 		 
 	}
 	
 	void withdraw(double amount) {
 		System.out.println("withdraw amount: " +amount);
 		balance = balance  - amount;
+		System.out.println("balance: "+balance);
+		System.out.println("----------------");
 	}
 	
 	void checkBalance() {

@@ -2,7 +2,7 @@ package javademo2;
 import java.util.Scanner;
 
 public class Cart {
-	    double total = 0;
+	    double total ;
 
 	    void showTotal() {
 	        System.out.println("Cart Total: Rs." + total);
@@ -29,12 +29,12 @@ public class Cart {
 	        c.showTotal();
 
 	        System.out.print("Enter price to ADD to cart: ");
-	        double addPrice = sc.nextDouble();
-	        c.addItem(addPrice);
+	        double a = sc.nextDouble();
+	        c.addItem(a);
 
 	        System.out.print("Enter price to REMOVE from cart: ");
-	        double removePrice = sc.nextDouble();
-	        c.removeItem(removePrice);
+	        double b = sc.nextDouble();
+	        c.removeItem(b);
 
 	        sc.close();
 	    }

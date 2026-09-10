@@ -26,7 +26,8 @@ public class LoanManagement {
 		
 		double intrest =calculateIntrest();
 		double total = loanAmount +intrest;
-		double emi = loantenure *12;
+		double months= loantenure *12;
+		double emi = total/months; 
 		System.out.println("emi to be payed:" +emi);
 		System.out.println("********************");
 		return emi;
